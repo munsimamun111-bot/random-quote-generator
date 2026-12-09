@@ -1,0 +1,63 @@
+*,*::after,*::before{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    list-style:none;
+}
+
+html,body{
+    height:100%;
+}
+
+
+body{
+    background-image:url(mountain.jpg);
+    background-size:cover;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+#container{/* From https://css.glass */
+background: rgba(255, 255, 255, 0.57);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(6.7px);
+-webkit-backdrop-filter: blur(6.7px);
+border: 1px solid rgba(255, 255, 255, 0.29);
+border-radius:20px;
+padding:25px 15px;
+width:85%;
+text-align:center;
+
+}
+#container p{
+    font-size:20px;
+    font-weight:bold;
+    color:262626;
+    margin-bottom:10px;
+
+}
+#container h4{
+ background:#262626;
+ color:#fff;
+ padding:10px 15px;
+ border-radius:5px;
+display:inline-block;
+
+}
+#container button{
+    display:block;
+    width:130px;
+    padding:10px;
+    border-radius:10px;
+    border:0px;
+    margin:10px auto 0;
+    background:#ddd;
+    cursor:pointer;
+
+}
+#button:hover{
+    background:#ddf;
+}
